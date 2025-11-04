@@ -46,7 +46,7 @@ CONFIG = {
 }
 
 try:
-    client = InferenceClient()
+    client = InferenceClient(base_url="https://router.huggingface.co/hf-inference")
 except Exception as e:
     print(f"Error initializing inference client: {e}")
     client = None
